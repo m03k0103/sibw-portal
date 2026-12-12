@@ -116,15 +116,20 @@
           </div>
         </a>
 
-        <!-- 公開時: product-card--coming-soon と aria-disabled="true" と Coming Soon バッジを削除し、data-href を href に変更して target="_blank" rel="noopener noreferrer" を追加してください -->
-        <a class="product-card product-card--coming-soon" aria-disabled="true" data-href="https://fundmesh.sibw.dev">
+        <a class="product-card" href="https://fundmesh.sibw.dev/" target="_blank" rel="noopener noreferrer">
           <div class="card-top">
             <span class="card-domain">fundmesh.sibw.dev</span>
-            <span class="badge badge--coming-soon">Coming Soon</span>
+            <span class="card-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+                <path d="M4.5 11.5L11.5 4.5" />
+                <path d="M5.5 4.5H11.5V10.5" />
+              </svg>
+            </span>
           </div>
           <div class="card-body">
             <div class="card-title-row">
               <h3 class="card-title">FundMesh</h3>
+              <span class="badge">Funding</span>
             </div>
             <p class="card-desc">政治資金収支データのネットワーク可視化</p>
           </div>
