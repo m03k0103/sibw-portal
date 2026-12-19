@@ -1,1 +1,20 @@
+# Cloudflare / Wrangler
 .wrangler/
+.dev.vars
+.dev.vars.*
+
+# Environment / secrets
+.env
+.env.*
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Local scratch / non-published assets
+images/
+Drops.md
