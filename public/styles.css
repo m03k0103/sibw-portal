@@ -41,6 +41,18 @@ a {
   color: inherit;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -104,6 +116,7 @@ a {
 }
 
 .site-nav a {
+  padding: 8px 4px;
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--text-secondary);
@@ -280,6 +293,7 @@ main {
   white-space: nowrap;
 }
 
+/* Reserved for upcoming ("Coming Soon") projects */
 .badge--coming-soon {
   color: var(--accent);
   background-color: var(--accent-surface);
@@ -292,6 +306,7 @@ main {
   color: var(--text-secondary);
 }
 
+/* Reserved for upcoming ("Coming Soon") projects */
 .product-card--coming-soon {
   opacity: 0.72;
   border-style: dashed;
@@ -327,6 +342,7 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  padding: 6px 2px;
   font-size: 0.875rem;
   color: var(--text-secondary);
   text-decoration: none;
@@ -347,6 +363,7 @@ main {
 }
 
 .footer-contact {
+  padding: 6px 2px;
   color: var(--text-secondary);
   text-decoration: none;
   transition: color 0.15s ease;
@@ -378,12 +395,25 @@ main {
   }
 
   .site-nav {
-    gap: 16px;
+    gap: 12px;
+  }
+
+  .site-nav a,
+  .footer-link,
+  .footer-contact {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-links {
+    gap: 16px;
   }
 }
 
